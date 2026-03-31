@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyPage</title>
+    <style>
+      .image {
+        display: flex;
+        margin: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Student Registration Form</h1>
+    <div class="image">
+      <div>
+        <img src="pic_us.jpg" alt="" style="width: 200px; padding: 20px" />
+      </div>
+      <!-- form -->
+      <div>
+        <form action="">
+          <div class="form-field">
+            <label for="rollNo">Roll No.:</label>
+            <input type="number" name="roll-no" />
+          </div>
+          <div class="form-field">
+            <label for="studentName">Student Name:</label>
+            <input type="text" name="student-name" placeholder="First Name" />
+            <span>-</span>
+            <input type="text" name="student-name" placeholder="Last Name" />
+          </div>
+          <div class="form-field">
+            <label for="fathetsName">Father's Name:</label>
+            <input type="text" name="fathers-name" />
+          </div>
+          <div class="form-field">
+            <label for="dob">Date of birth:</label>
+            <input type="number" name="day" placeholder="Day" />
+            <span>-</span>
+            <input type="number" name="month" placeholder="Month" />
+            <span>-</span>
+            <input type="number" name="year" placeholder="Year" />
+            <span> <strong>(DD-MM-YYYY)</strong></span>
+          </div>
+          <div class="form-field">
+            <label for="mobileNumber">Mobile no.:</label>
+            <select name="code" id="">
+              <option value="91">+91</option>
+              <option value="977">+977</option>
+            </select>
+            <input type="number" name="mobile-number" />
+          </div>
+          <div class="form-field">
+            <label for="email">Email id:</label>
+            <input type="email" name="" email-id />
+          </div>
+          <div class="form-field">
+            <label for="password">Password:</label>
+            <input type="password" name="password" />
+          </div>
+          <div class="form-field">
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" value="male" />
+            <label>Male</label>
+            <input type="radio" name="gender" value="female" />
+            <label>Female</label>
+          </div>
+          <div class="form-field">
+            <label for="department">Department:</label>
+            <input type="checkbox" name="department" value="sce" />
+            <label>CSE</label>
+            <input type="checkbox" name="department" value="it" />
+            <label>IT</label>
+            <input type="checkbox" name="department" value="ece" />
+            <label>ECE</label
+            ><input type="checkbox" name="department" value="civil" />
+            <label>Civil</label>
+          </div>
+          <div class="form-field">
+            <label for="course">Course:</label>
+            <select name="course" id="">
+              <option value="select">
+                ------Select Current Courses-------
+              </option>
+              <option value=".py">Python</option>
+              <option value="html">Html</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="studentPhoto">Student photo:</label>
+            <input type="file" placeholder="Choose File" />
+          </div>
+          <div class="form-field">
+            <label for="city">City:</label>
+            <input type="text" name="city" />
+          </div>
+          <div class="form-field">
+            <label for="address">Address:</label>
+            <textarea name="address"></textarea>
+          </div>
+
+          <button id="r-button">Register</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
